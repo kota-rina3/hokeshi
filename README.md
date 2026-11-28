@@ -23,14 +23,14 @@
 |蓝奏云盘|lanzou.disk.otohime|4.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/lanzou4.0.0 "点击")|
 |语雀|com.yuque.otohime|4.2.1.1333|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/yuque4.2.1.1333 "点击")|
 |MoeKoe Music|moekoemusic|1.6.8|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/moekoe1.6.8 "点击")|
-|腾讯元宝|com.tencent.yuanbao.otohime|2.83.10|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/yuanbao2.83.10 "点击")|
+|腾讯元宝|com.tencent.yuanbao.otohime|2.94.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/yuanbao2.94.0 "点击")|
 |小丸工具箱粉丝重制版 for Linux|maruko.toolbox.rewrite|1.1.2|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/MarukoToolbox-Rewrite-Linux/releases/tag/1.1.2 "点击")|
 |观潮台|dowjones.guanchaotai.otohime|2.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/guanchaotai-2.0 "点击")|
 |lossless-cut无损剪辑|github.mifi.losslesscut|3.70.2|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/losslesscut-v3.70.2 "点击")|
 |高途编程 for Linux|gaotu-coding-otohime|1.1.3|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/gtbc-1.1.3 "点击")|
 |扣子|com.coze.uos|1.1.43|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/coze-1.1.43 "点击")|
 |WorkBuddy|cn.workbuddy.otohime|5.5.6|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/workbuddy-5.5.6 "点击")|
-|omofun|app.omoo.otohime|2.0.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/omofun-2.0.1 "点击")|
+|omofun|app.omoo.otohime|2.0.5|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/omofun-2.0.5 "点击")|
 |彩咲乙女——renpy安装启动器|otohime.renpy.ayasaki.otome|8.5.4.7|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/renpy/releases/tag/8.5.4.7 "点击")|
 |百度翻译|com.baidu.translateclient|2.4.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/bdfanyi-2.4.1 "点击")|
 |缘之空重制版 for Linux|yosuga-no-sora-remake-linux|1.0.9|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/yosuga-no-sora-remake-linux/releases/tag/1.0.9 "点击")|
@@ -41,6 +41,6 @@
 |百度翻译企业版|com.baidu.translateclient.company|1.2.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/bdfanyi-company-1.2.1 "点击")|
 |海马云电脑|com.haimacloud.otohime|2.7.3.417|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/haimacloud2.7.3 "点击")|
 |荐片|app.jianpian.otohime|5.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/jianpian-v5.0.0 "点击")|
-|网易有道翻译|netease.youdao.dict.otohime|11.3.26.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/youdaodict-v11.3.26.0 "点击")|
+|网易有道翻译|netease.youdao.dict.otohime|11.3.30.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/youdaodict-v11.3.30.0 "点击")|
 |Loomy|cn.xunfei.loomy.otohime|0.9.39.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/Loomy0.9.39 "点击")|
 |  ？ | ？  |  ？ |  ？ |？|
