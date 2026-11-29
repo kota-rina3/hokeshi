@@ -1,5 +1,5 @@
  # hokeshi
-校医的保健室，有新奇玩意
+校医保健室，有新奇玩意
 > 觉得好用请给个star吧~！若有问题或建议，请开issue或来Q群634133484
 
 |软件名         |包名           |版本号        |支持架构       |           地址|
@@ -40,7 +40,7 @@
 |ZCode-Libre|zcode-libre|3.14.5|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/ZCode-Librev3.14.5 "点击")|
 |百度翻译企业版|com.baidu.translateclient.company|1.2.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/bdfanyi-company-1.2.1 "点击")|
 |海马云电脑|com.haimacloud.otohime|2.7.3.417|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/haimacloud2.7.3 "点击")|
-|荐片|app.jianpian.otohime|5.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/jianpian-v5.0.0 "点击")|
+|荐片|\|\|\|Linux移植版暂停维护，请用网页版：jianpian.tv|
 |网易有道翻译|netease.youdao.dict.otohime|11.3.30.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/youdaodict-v11.3.30.0 "点击")|
 |Loomy|cn.xunfei.loomy.otohime|0.9.39.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/Loomy0.9.39 "点击")|
 |  ？ | ？  |  ？ |  ？ |？|
