@@ -7,7 +7,7 @@
 |微信多重影|otohime.wechat.kages|4.0|amd64、arm64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/wechat-kages-4.0 "点击")|
 |希沃白板5 for Linux|com.seewo.easinote5|5.2.2.4.13984-fix1|amd64、arm64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/easinote5-20260918 "点击")|
 |抖音 for linux|com.douyin.otohime|8.7.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/douyin8.7.1 "点击")|
-|网易云音乐 for Linux|netease.cloud.music.otohime|3.1.41|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/NeteaseCloudMusic3.1.41 "点击")|
+|网易云音乐 for Linux|netease.cloud.music.otohime|3.1.41.2|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/NeteaseCloudMusic3.1.41.2 "点击")|
 |响七菜切图NG|otohime.hibikinana.cutemoji|7.1|amd64、arm64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/hbknana-ng "点击")|
 |小丑牌|balatro-linux|1.1.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/balatro-linux1.1.0 "点击")|
 |千问客户端 for linux|com.qianwen.otohime|4.9.0.229|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/qwen-linux-4.9.0.229 "点击")|
@@ -29,7 +29,7 @@
 |lossless-cut无损剪辑|github.mifi.losslesscut|3.70.2|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/losslesscut-v3.70.2 "点击")|
 |高途编程 for Linux|gaotu-coding-otohime|1.1.3|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/gtbc-1.1.3 "点击")|
 |扣子|com.coze.uos|1.1.43|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/coze-1.1.43 "点击")|
-|WorkBuddy|cn.workbuddy.otohime|5.5.6|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/workbuddy-5.5.6 "点击")|
+|WorkBuddy|cn.workbuddy.otohime|5.11.6|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/workbuddy-5.11.6 "点击")|
 |omofun|app.omoo.otohime|2.0.5|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/omofun-2.0.5 "点击")|
 |彩咲乙女——renpy安装启动器|otohime.renpy.ayasaki.otome|8.5.4.7|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/renpy/releases/tag/8.5.4.7 "点击")|
 |百度翻译|com.baidu.translateclient|2.4.1|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/bdfanyi-2.4.1 "点击")|
