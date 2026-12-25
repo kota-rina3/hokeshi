@@ -43,4 +43,5 @@
 |荐片|Linux移植版暂停维护，请用网页版：jianpian.tv|
 |网易有道翻译|netease.youdao.dict.otohime|11.3.30.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/youdaodict-v11.3.30.0 "点击")|
 |Loomy|cn.xunfei.loomy.otohime|2.0.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/Loomy2.0.0.0 "点击")|
+|智谱清言客户端|com.chatglm.uos|2.0.9|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/chatglm-v2.0.9 "点击")|
 |  ？ | ？  |  ？ |  ？ |？|
