@@ -1,6 +1,7 @@
  # hokeshi
 校医保健室，有新奇玩意
-> 觉得好用请给个star吧~！若有问题或建议，请开issue或来Q群634133484
+> 觉得好用请给个star吧~！若有问题或建议，请开issue或来Q群634133484。
+> 软件仅供学习交流使用，勿用于商业用途
 
 |软件名         |包名           |版本号        |支持架构       |           地址|
 | ------------ | ------------ | ------------ | ------------ | ------------ |
@@ -44,4 +45,5 @@
 |网易有道翻译|netease.youdao.dict.otohime|11.3.30.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/youdaodict-v11.3.30.0 "点击")|
 |Loomy|cn.xunfei.loomy.otohime|2.0.0.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/Loomy2.0.0.0 "点击")|
 |智谱清言客户端|com.chatglm.uos|2.0.9|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/chatglm-v2.0.9 "点击")|
+|天翼云盘|tianyiyun.ecloud189.otohime|0.1.0|amd64、arm64、loong64|[点击](https://github.com/kota-rina3/hokeshi/releases/tag/tianyiyun0.1.0 "点击")|
 |  ？ | ？  |  ？ |  ？ |？|
